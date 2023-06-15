@@ -19,8 +19,11 @@ Embarking on a renovation project is an exciting endeavour that allows you to tr
 So, if you're ready to breathe new life into your home, start planning your renovation project today. And when it comes to outdoor areas, consider the practicality and style of non-slip outdoor tiles. With careful planning and execution, your renovated home will become a haven that you can enjoy for years to come.
 
 **Initial Tiles & Bathware**
+
 26 Sterling Rd, Minchinbury NSW 2760, Australia
+
 https://initialtilesandbathware.com.au/
+
 +61 (02) 9623 0000
 
 ![Initial tiles & Bathware Google Business Profile](https://i2.paste.pics/5aff31e5dfab7106e2d10cc85b969387.png?trs=9cb1f3e4bce3d8bb65ce05b5553709ffc739c39c70aee0385cecba8168388b69)
